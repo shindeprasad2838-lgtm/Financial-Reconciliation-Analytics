@@ -1,0 +1,176 @@
+invoice_id,po_id,vendor_id_inv,invoice_date,product_name_inv,quantity_inv,unit_price_inv,total_amount_inv,invoice_status,vendor_id_po,po_date,product_name_po,quantity_po,unit_price_po,total_amount_po,po_status,_merge,vendor_match,quantity_match,price_match,amount_match,reconciliation_status,discrepancy_amount,is_duplicate,date_invalid,final_status
+INV0001,PO1109,V011,2026-07-12,office chair,25,6360,159000,Paid,V011,2026-06-26,office chair,25.0,6060.0,151500.0,Closed,both,True,True,False,False,Price Mismatch,7500.0,False,False,Price Mismatch
+INV0002,PO1435,V002,2026-04-27,cat6 cable box,60,6170,370200,Under Review,V002,2026-04-04,cat6 cable box,60.0,5140.0,308400.0,Approved,both,True,True,False,False,Price Mismatch,61800.0,False,False,Price Mismatch
+INV0003,PO1238,V018,2026-03-15,cat6 cable box,80,4270,341600,Received,V018,2026-03-08,cat6 cable box,80.0,3880.0,310400.0,Approved,both,True,True,False,False,Price Mismatch,31200.0,False,False,Price Mismatch
+INV0004,PO1143,V010,2026-10-22,desktop computer,10,34640,346400,Under Review,V010,2026-10-17,desktop computer,10.0,32070.0,320700.0,Closed,both,True,True,False,False,Price Mismatch,25700.0,False,False,Price Mismatch
+INV0005,PO1225,V017,2026-09-19,desktop computer,40,31940,1277600,Received,V017,2026-08-22,desktop computer,40.0,29040.0,1161600.0,Closed,both,True,True,False,False,Price Mismatch,116000.0,False,False,Price Mismatch
+INV0006,PO1269,V016,2026-06-09,network switch,20,12750,255000,Under Review,V016,2026-05-25,network switch,20.0,14170.0,283400.0,Approved,both,True,True,False,False,Price Mismatch,-28400.0,False,False,Price Mismatch
+INV0007,PO1007,V004,2026-08-08,a4 paper ream,40,240,9600,Under Review,V004,2026-07-10,a4 paper ream,40.0,260.0,10400.0,Approved,both,True,True,False,False,Price Mismatch,-800.0,False,False,Price Mismatch
+INV0008,PO1338,V016,2026-07-17,laptop,50,50500,2525000,Received,V016,2026-07-12,laptop,50.0,43910.0,2195500.0,Approved,both,True,True,False,False,Price Mismatch,329500.0,False,False,Price Mismatch
+INV0009,PO1138,V018,2026-02-27,monitor 24 inch,5,9310,46550,Paid,V018,2026-02-01,monitor 24 inch,5.0,8620.0,43100.0,Approved,both,True,True,False,False,Price Mismatch,3450.0,False,False,Price Mismatch
+INV0010,PO1294,V017,2026-02-20,cleaning service pack,20,8070,161400,Received,V017,2026-02-16,cleaning service pack,20.0,7020.0,140400.0,Closed,both,True,True,False,False,Price Mismatch,21000.0,False,False,Price Mismatch
+INV0011,PO1276,V015,2026-04-02,network switch,50,15950,797500,Under Review,V015,2026-03-27,network switch,50.0,13290.0,664500.0,Approved,both,True,True,False,False,Price Mismatch,133000.0,False,False,Price Mismatch
+INV0012,PO1406,V008,2026-06-26,network switch,20,13960,279200,Received,V008,2026-06-22,network switch,20.0,15170.0,303400.0,Approved,both,True,True,False,False,Price Mismatch,-24200.0,False,False,Price Mismatch
+INV0013,PO1257,V012,2026-02-19,desktop computer,100,36220,3622000,Paid,V012,2026-01-26,desktop computer,100.0,34500.0,3450000.0,Approved,both,True,True,False,False,Price Mismatch,172000.0,False,False,Price Mismatch
+INV0014,PO1354,V011,2026-07-03,cleaning service pack,25,10930,273250,Paid,V011,2026-06-30,cleaning service pack,25.0,11880.0,297000.0,Cancelled,both,True,True,False,False,Price Mismatch,-23750.0,False,False,Price Mismatch
+INV0015,PO1029,V018,2026-06-16,lab microscope,100,33650,3365000,Received,V018,2026-06-13,lab microscope,100.0,30590.0,3059000.0,Approved,both,True,True,False,False,Price Mismatch,306000.0,False,False,Price Mismatch
+INV0016,PO1256,V018,2026-11-06,whiteboard,50,2040,102000,Under Review,V018,2026-10-18,whiteboard,50.0,2270.0,113500.0,Closed,both,True,True,False,False,Price Mismatch,-11500.0,False,False,Price Mismatch
+INV0017,PO1428,V009,2026-03-29,office chair,100,8560,856000,Received,V009,2026-03-03,office chair,100.0,7780.0,778000.0,Approved,both,True,True,False,False,Price Mismatch,78000.0,False,False,Price Mismatch
+INV0018,PO1216,V008,2026-07-19,cleaning service pack,10,8070,80700,Paid,V008,2026-07-12,cleaning service pack,10.0,8970.0,89700.0,Approved,both,True,True,False,False,Price Mismatch,-9000.0,False,False,Price Mismatch
+INV0019,PO1290,V008,2026-04-25,standing desk,40,23010,920400,Paid,V008,2026-04-14,standing desk,40.0,21910.0,876400.0,Approved,both,True,True,False,False,Price Mismatch,44000.0,False,False,Price Mismatch
+INV0020,PO1204,V010,2026-03-31,whiteboard,25,3940,98500,Paid,V010,2026-03-04,whiteboard,25.0,3580.0,89500.0,Approved,both,True,True,False,False,Price Mismatch,9000.0,False,False,Price Mismatch
+INV0021,PO1485,V001,2026-03-21,desktop computer,50,40560,2028000,Under Review,V001,2026-02-21,desktop computer,50.0,33800.0,1690000.0,Approved,both,True,True,False,False,Price Mismatch,338000.0,False,False,Price Mismatch
+INV0022,PO1147,V007,2026-02-20,ups 1kva,20,7630,152600,Received,V007,2026-02-15,ups 1kva,20.0,6360.0,127200.0,Approved,both,True,True,False,False,Price Mismatch,25400.0,False,False,Price Mismatch
+INV0023,PO1163,V009,2026-10-18,printer cartridge,30,2350,70500,Received,V009,2026-09-25,printer cartridge,30.0,2040.0,61200.0,Closed,both,True,True,False,False,Price Mismatch,9300.0,False,False,Price Mismatch
+INV0024,PO1283,V014,2026-07-28,cat6 cable box,5,4530,22650,Received,V014,2026-07-09,cat6 cable box,5.0,3940.0,19700.0,Approved,both,True,True,False,False,Price Mismatch,2950.0,False,False,Price Mismatch
+INV0025,PO1011,V011,2026-02-20,cleaning service pack,15,7110,106650,Under Review,V011,2026-01-21,cleaning service pack,15.0,6460.0,96900.0,Closed,both,True,True,False,False,Price Mismatch,9750.0,False,False,Price Mismatch
+INV0026,PO1390,V009,2026-05-15,monitor 24 inch,60,8350,501000,Received,V009,2026-05-07,monitor 24 inch,60.0,7950.0,477000.0,Approved,both,True,True,False,False,Price Mismatch,24000.0,False,False,Price Mismatch
+INV0027,PO1196,V010,2026-08-16,laptop,80,54180,4334400,Under Review,V010,2026-07-26,laptop,80.0,51600.0,4128000.0,Approved,both,True,True,False,False,Price Mismatch,206400.0,False,False,Price Mismatch
+INV0028,PO1105,V013,2026-08-10,printer cartridge,80,3330,266400,Paid,V013,2026-07-31,printer cartridge,80.0,3170.0,253600.0,Closed,both,True,True,False,False,Price Mismatch,12800.0,False,False,Price Mismatch
+INV0029,PO1398,V010,2026-06-10,software license,5,10740,53700,Paid,V010,2026-06-06,software license,5.0,10230.0,51150.0,Approved,both,True,True,False,False,Price Mismatch,2550.0,False,False,Price Mismatch
+INV0030,PO1050,V014,2026-10-09,ups 1kva,60,8680,520800,Received,V014,2026-09-29,ups 1kva,60.0,7890.0,473400.0,Approved,both,True,True,False,False,Price Mismatch,47400.0,False,False,Price Mismatch
+INV0031,PO1068,V008,2026-08-19,cleaning service pack,12,7920,95040,Paid,V008,2026-08-04,cleaning service pack,12.0,7330.0,87960.0,Approved,both,True,True,False,False,Price Mismatch,7080.0,False,False,Price Mismatch
+INV0032,PO1209,V018,2026-03-08,printer cartridge,15,2740,41100,Received,V018,2026-02-06,printer cartridge,15.0,3050.0,45750.0,Approved,both,True,True,False,False,Price Mismatch,-4650.0,False,False,Price Mismatch
+INV0033,PO1224,V001,2026-04-04,monitor 24 inch,5,9880,49400,Paid,V001,2026-03-10,monitor 24 inch,5.0,8590.0,42950.0,Closed,both,True,True,False,False,Price Mismatch,6450.0,False,False,Price Mismatch
+INV0034,PO1008,V012,2026-02-20,office chair,20,7980,159600,Received,V012,2026-02-10,office chair,20.0,6940.0,138800.0,Approved,both,True,True,False,False,Price Mismatch,20800.0,False,False,Price Mismatch
+INV0035,PO1317,V007,2026-07-19,standing desk,5,15230,76150,Received,V007,2026-06-23,standing desk,5.0,16920.0,84600.0,Approved,both,True,True,False,False,Price Mismatch,-8450.0,False,False,Price Mismatch
+INV0036,PO1478,V015,2026-10-20,network switch,25,11410,285250,Under Review,V015,2026-10-15,network switch,25.0,10870.0,271750.0,Closed,both,True,True,False,False,Price Mismatch,13500.0,False,False,Price Mismatch
+INV0037,PO1172,V020,2026-02-28,cat6 cable box,12,4970,59640,Under Review,V020,2026-02-09,cat6 cable box,12.0,4730.0,56760.0,Approved,both,True,True,False,False,Price Mismatch,2880.0,False,False,Price Mismatch
+INV0038,PO1004,V015,2026-02-22,cat6 cable box,30,4150,124500,Received,V015,2026-02-14,cat6 cable box,30.0,3460.0,103800.0,Approved,both,True,True,False,False,Price Mismatch,20700.0,False,False,Price Mismatch
+INV0039,PO1071,V015,2026-05-03,printer cartridge,15,2540,38100,Paid,V015,2026-04-29,printer cartridge,15.0,2420.0,36300.0,Approved,both,True,True,False,False,Price Mismatch,1800.0,False,False,Price Mismatch
+INV0040,PO1207,V004,2026-06-05,network switch,80,10820,865600,Paid,V004,2026-05-19,network switch,80.0,12020.0,961600.0,Approved,both,True,True,False,False,Price Mismatch,-96000.0,False,False,Price Mismatch
+INV0041,PO1263,V006,2026-04-03,desktop computer,78,36360,2836080,Received,V006,2026-03-04,desktop computer,80.0,36360.0,2908800.0,Approved,both,True,False,True,False,Quantity Mismatch,-72720.0,False,False,Quantity Mismatch
+INV0042,PO1497,V019,2026-04-27,office chair,45,6620,297900,Under Review,V019,2026-04-07,office chair,50.0,6620.0,331000.0,Approved,both,True,False,True,False,Quantity Mismatch,-33100.0,False,False,Quantity Mismatch
+INV0043,PO1104,V008,2026-08-25,network switch,15,10800,162000,Received,V008,2026-08-16,network switch,20.0,10800.0,216000.0,Approved,both,True,False,True,False,Quantity Mismatch,-54000.0,False,False,Quantity Mismatch
+INV0044,PO1146,V020,2026-03-22,laptop,95,47990,4559050,Under Review,V020,2026-02-24,laptop,100.0,47990.0,4799000.0,Closed,both,True,False,True,False,Quantity Mismatch,-239950.0,False,False,Quantity Mismatch
+INV0045,PO1176,V018,2026-04-25,a4 paper ream,20,280,5600,Under Review,V018,2026-04-11,a4 paper ream,25.0,280.0,7000.0,Cancelled,both,True,False,True,False,Quantity Mismatch,-1400.0,False,False,Quantity Mismatch
+INV0046,PO1079,V003,2026-07-11,ups 1kva,50,6850,342500,Paid,V003,2026-06-14,ups 1kva,60.0,6850.0,411000.0,Approved,both,True,False,True,False,Quantity Mismatch,-68500.0,False,False,Quantity Mismatch
+INV0047,PO1137,V007,2026-04-26,standing desk,23,15860,364780,Paid,V007,2026-04-06,standing desk,25.0,15860.0,396500.0,Approved,both,True,False,True,False,Quantity Mismatch,-31720.0,False,False,Quantity Mismatch
+INV0048,PO1085,V007,2026-04-08,cat6 cable box,95,4170,396150,Received,V007,2026-04-01,cat6 cable box,100.0,4170.0,417000.0,Approved,both,True,False,True,False,Quantity Mismatch,-20850.0,False,False,Quantity Mismatch
+INV0049,PO1488,V013,2026-06-11,monitor 24 inch,15,8070,121050,Received,V013,2026-06-08,monitor 24 inch,20.0,8070.0,161400.0,Approved,both,True,False,True,False,Quantity Mismatch,-40350.0,False,False,Quantity Mismatch
+INV0050,PO1126,V016,2026-10-04,cleaning service pack,10,8660,86600,Paid,V016,2026-09-11,cleaning service pack,12.0,8660.0,103920.0,Approved,both,True,False,True,False,Quantity Mismatch,-17320.0,False,False,Quantity Mismatch
+INV0051,PO1201,V005,2026-08-18,desktop computer,15,32840,492600,Received,V005,2026-08-05,desktop computer,25.0,32840.0,821000.0,Approved,both,True,False,True,False,Quantity Mismatch,-328400.0,False,False,Quantity Mismatch
+INV0052,PO1051,V009,2026-06-29,office chair,90,6940,624600,Paid,V009,2026-06-14,office chair,100.0,6940.0,694000.0,Approved,both,True,False,True,False,Quantity Mismatch,-69400.0,False,False,Quantity Mismatch
+INV0053,PO1321,V020,2026-06-16,cleaning service pack,40,7480,299200,Received,V020,2026-06-04,cleaning service pack,50.0,7480.0,374000.0,Approved,both,True,False,True,False,Quantity Mismatch,-74800.0,False,False,Quantity Mismatch
+INV0054,PO1474,V019,2026-10-18,cleaning service pack,78,9190,716820,Under Review,V019,2026-10-08,cleaning service pack,80.0,9190.0,735200.0,Approved,both,True,False,True,False,Quantity Mismatch,-18380.0,False,False,Quantity Mismatch
+INV0055,PO1251,V017,2026-03-09,desktop computer,28,33660,942480,Paid,V017,2026-03-02,desktop computer,30.0,33660.0,1009800.0,Approved,both,True,False,True,False,Quantity Mismatch,-67320.0,False,False,Quantity Mismatch
+INV0056,PO1352,V013,2026-02-08,standing desk,1,17720,17720,Paid,V013,2026-02-04,standing desk,10.0,17720.0,177200.0,Approved,both,True,False,True,False,Quantity Mismatch,-159480.0,False,False,Quantity Mismatch
+INV0057,PO1490,V016,2026-05-29,lab microscope,20,26520,530400,Paid,V016,2026-05-13,lab microscope,25.0,26520.0,663000.0,Closed,both,True,False,True,False,Quantity Mismatch,-132600.0,False,False,Quantity Mismatch
+INV0058,PO1046,V011,2026-09-23,laptop,58,38820,2251560,Paid,V011,2026-09-06,laptop,60.0,38820.0,2329200.0,Approved,both,True,False,True,False,Quantity Mismatch,-77640.0,False,False,Quantity Mismatch
+INV0059,PO1421,V003,2026-09-24,cat6 cable box,8,3320,26560,Received,V003,2026-09-03,cat6 cable box,10.0,3320.0,33200.0,Approved,both,True,False,True,False,Quantity Mismatch,-6640.0,False,False,Quantity Mismatch
+INV0060,PO1115,V009,2026-03-27,lab microscope,10,36090,360900,Paid,V009,2026-03-04,lab microscope,12.0,36090.0,433080.0,Closed,both,True,False,True,False,Quantity Mismatch,-72180.0,False,False,Quantity Mismatch
+INV0061,PO1427,V013,2026-09-18,cleaning service pack,10,7880,78800,Under Review,V013,2026-08-28,cleaning service pack,15.0,7880.0,118200.0,Approved,both,True,False,True,False,Quantity Mismatch,-39400.0,False,False,Quantity Mismatch
+INV0062,PO1489,V005,2026-06-19,desktop computer,28,30740,860720,Paid,V005,2026-05-26,desktop computer,30.0,30740.0,922200.0,Approved,both,True,False,True,False,Quantity Mismatch,-61480.0,False,False,Quantity Mismatch
+INV0063,PO1022,V006,2026-06-18,cat6 cable box,5,5070,25350,Received,V006,2026-06-06,cat6 cable box,10.0,5070.0,50700.0,Closed,both,True,False,True,False,Quantity Mismatch,-25350.0,False,False,Quantity Mismatch
+INV0064,PO1318,V012,2026-09-15,a4 paper ream,90,270,24300,Received,V012,2026-08-18,a4 paper ream,100.0,270.0,27000.0,Closed,both,True,False,True,False,Quantity Mismatch,-2700.0,False,False,Quantity Mismatch
+INV0065,PO1117,V019,2026-04-29,ups 1kva,25,7040,176000,Received,V019,2026-04-16,ups 1kva,30.0,7040.0,211200.0,Approved,both,True,False,True,False,Quantity Mismatch,-35200.0,False,False,Quantity Mismatch
+INV0066,PO1467,V013,2026-01-19,cat6 cable box,3,4170,12510,Received,V013,2026-01-09,cat6 cable box,5.0,4170.0,20850.0,Closed,both,True,False,True,False,Quantity Mismatch,-8340.0,False,False,Quantity Mismatch
+INV0067,PO1135,V006,2026-09-16,office chair,90,5090,458100,Paid,V006,2026-09-09,office chair,100.0,5090.0,509000.0,Approved,both,True,False,True,False,Quantity Mismatch,-50900.0,False,False,Quantity Mismatch
+INV0068,PO1334,V003,2026-08-26,network switch,98,10410,1020180,Received,V003,2026-08-20,network switch,100.0,10410.0,1041000.0,Cancelled,both,True,False,True,False,Quantity Mismatch,-20820.0,False,False,Quantity Mismatch
+INV0069,PO1393,V018,2026-09-22,software license,25,14180,354500,Under Review,V018,2026-09-05,software license,30.0,14180.0,425400.0,Approved,both,True,False,True,False,Quantity Mismatch,-70900.0,False,False,Quantity Mismatch
+INV0070,PO1426,V001,2026-10-16,standing desk,78,17790,1387620,Under Review,V001,2026-10-10,standing desk,80.0,17790.0,1423200.0,Approved,both,True,False,True,False,Quantity Mismatch,-35580.0,False,False,Quantity Mismatch
+INV0071,PO1418,V017,2026-02-20,a4 paper ream,56,300,16800,Received,V017,2026-02-03,a4 paper ream,60.0,280.0,16800.0,Approved,both,True,False,False,True,Quantity Mismatch,0.0,False,False,Quantity Mismatch
+INV0072,PO1082,V014,2026-04-15,ups 1kva,75,7520,564000,Paid,V014,2026-04-04,ups 1kva,80.0,7050.0,564000.0,Approved,both,True,False,False,True,Quantity Mismatch,0.0,False,False,Quantity Mismatch
+INV0073,PO1439,V008,2026-03-24,standing desk,80,26275,2102000,Received,V008,2026-03-19,standing desk,100.0,21020.0,2102000.0,Closed,both,True,False,False,True,Quantity Mismatch,0.0,False,False,Quantity Mismatch
+INV0074,PO1195,V004,2026-07-31,office chair,54,6400,345600,Received,V004,2026-07-07,office chair,60.0,5760.0,345600.0,Approved,both,True,False,False,True,Quantity Mismatch,0.0,False,False,Quantity Mismatch
+INV0075,PO1121,V014,2026-09-08,cleaning service pack,8,12525,100200,Under Review,V014,2026-08-14,cleaning service pack,10.0,10020.0,100200.0,Cancelled,both,True,False,False,True,Quantity Mismatch,0.0,False,False,Quantity Mismatch
+INV0076,PO1272,V017,2026-10-19,a4 paper ream,56,300,16800,Received,V017,2026-10-15,a4 paper ream,60.0,280.0,16800.0,Cancelled,both,True,False,False,True,Quantity Mismatch,0.0,False,False,Quantity Mismatch
+INV0077,PO1287,V005,2026-04-29,monitor 24 inch,80,10300,824000,Received,V005,2026-03-30,monitor 24 inch,100.0,8240.0,824000.0,Closed,both,True,False,False,True,Quantity Mismatch,0.0,False,False,Quantity Mismatch
+INV0078,PO1258,V015,2026-08-17,software license,22,13125,288750,Paid,V015,2026-08-12,software license,25.0,11550.0,288750.0,Approved,both,True,False,False,True,Quantity Mismatch,0.0,False,False,Quantity Mismatch
+INV0079,PO1084,V014,2026-09-02,lab microscope,36,38400,1382400,Received,V014,2026-08-19,lab microscope,40.0,34560.0,1382400.0,Approved,both,True,False,False,True,Quantity Mismatch,0.0,False,False,Quantity Mismatch
+INV0080,PO1111,V016,2026-02-04,laptop,44,57125,2513500,Under Review,V016,2026-01-31,laptop,50.0,50270.0,2513500.0,Cancelled,both,True,False,False,True,Quantity Mismatch,0.0,False,False,Quantity Mismatch
+INV0081,PO1166,V006,2026-06-12,standing desk,12,18500,222000,Paid,V007,2026-06-01,standing desk,12.0,18500.0,222000.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0082,PO1073,V016,2026-07-31,printer cartridge,50,3110,155500,Paid,V009,2026-07-28,printer cartridge,50.0,3110.0,155500.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0083,PO1009,V009,2026-04-18,cat6 cable box,15,4690,70350,Paid,V006,2026-03-29,cat6 cable box,15.0,4690.0,70350.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0084,PO1020,V006,2026-07-04,ups 1kva,20,7700,154000,Under Review,V004,2026-06-28,ups 1kva,20.0,7700.0,154000.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0085,PO1453,V009,2026-05-16,printer cartridge,30,2270,68100,Received,V007,2026-05-10,printer cartridge,30.0,2270.0,68100.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0086,PO1114,V013,2026-05-03,ups 1kva,60,5970,358200,Received,V016,2026-04-26,ups 1kva,60.0,5970.0,358200.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0087,PO1053,V004,2026-11-03,laptop,60,45510,2730600,Under Review,V003,2026-10-20,laptop,60.0,45510.0,2730600.0,Cancelled,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0088,PO1018,V003,2026-08-09,safety helmet,30,380,11400,Under Review,V014,2026-07-19,safety helmet,30.0,380.0,11400.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0089,PO1042,V007,2026-02-07,network switch,30,10750,322500,Paid,V016,2026-02-04,network switch,30.0,10750.0,322500.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0090,PO1052,V005,2026-06-30,monitor 24 inch,80,10250,820000,Under Review,V013,2026-06-07,monitor 24 inch,80.0,10250.0,820000.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0091,PO1468,V012,2026-06-28,network switch,30,15920,477600,Paid,V003,2026-06-23,network switch,30.0,15920.0,477600.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0092,PO1493,V016,2026-03-21,network switch,30,11740,352200,Received,V011,2026-03-15,network switch,30.0,11740.0,352200.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0093,PO1136,V020,2026-06-02,lab microscope,60,41190,2471400,Received,V019,2026-05-29,lab microscope,60.0,41190.0,2471400.0,Cancelled,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0094,PO1415,V013,2026-04-07,office chair,50,6540,327000,Paid,V017,2026-03-22,office chair,50.0,6540.0,327000.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0095,PO1443,V015,2026-02-12,laptop,30,42400,1272000,Received,V007,2026-01-25,laptop,30.0,42400.0,1272000.0,Closed,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0096,PO1129,V006,2026-09-21,whiteboard,80,2780,222400,Received,V008,2026-09-13,whiteboard,80.0,2780.0,222400.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0097,PO1151,V005,2026-03-15,lab microscope,30,30480,914400,Received,V009,2026-03-04,lab microscope,30.0,30480.0,914400.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0098,PO1479,V008,2026-07-22,monitor 24 inch,60,10280,616800,Under Review,V014,2026-07-18,monitor 24 inch,60.0,10280.0,616800.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0099,PO1424,V014,2026-03-29,monitor 24 inch,25,10180,254500,Received,V018,2026-03-06,monitor 24 inch,25.0,10180.0,254500.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0100,PO1335,V003,2026-02-27,ups 1kva,100,6920,692000,Under Review,V011,2026-02-07,ups 1kva,100.0,6920.0,692000.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0101,PO1127,V015,2026-06-06,printer cartridge,60,2370,142200,Received,V009,2026-05-26,printer cartridge,60.0,2370.0,142200.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0102,PO1447,V018,2026-06-27,a4 paper ream,50,250,12500,Under Review,V007,2026-06-18,a4 paper ream,50.0,250.0,12500.0,Closed,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0103,PO1237,V019,2026-02-14,lab microscope,50,28260,1413000,Under Review,V012,2026-02-04,lab microscope,50.0,28260.0,1413000.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0104,PO1131,V014,2026-10-02,ups 1kva,25,7880,197000,Received,V010,2026-09-04,ups 1kva,25.0,7880.0,197000.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0105,PO1227,V016,2026-10-26,laptop,80,49920,3993600,Paid,V020,2026-09-28,laptop,80.0,49920.0,3993600.0,Approved,both,False,True,True,True,Vendor Mismatch,0.0,False,False,Vendor Mismatch
+INV0106,,V005,2026-03-18,office chair,25,7330,183250,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0107,,V011,2026-06-02,lab microscope,80,28290,2263200,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0108,,V017,2026-06-19,whiteboard,50,2360,118000,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0109,,V007,2026-02-20,a4 paper ream,20,260,5200,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0110,,V003,2026-10-28,printer cartridge,60,1840,110400,Under Review,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0111,,V011,2026-10-18,a4 paper ream,20,310,6200,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0112,,V011,2026-05-17,office chair,60,4720,283200,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0113,,V009,2026-11-14,software license,100,29970,2997000,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0114,,V004,2026-04-13,printer cartridge,30,2950,88500,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0115,,V012,2026-02-24,safety helmet,20,570,11400,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0116,PO9085,V020,2026-05-11,network switch,5,11380,56900,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0117,PO9095,V013,2026-07-07,cleaning service pack,100,8540,854000,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0118,PO9029,V008,2026-06-04,standing desk,10,17600,176000,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0119,PO9050,V005,2026-10-23,cat6 cable box,100,5120,512000,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0120,PO9023,V013,2026-10-19,ups 1kva,25,5830,145750,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0121,PO9041,V013,2026-09-21,printer cartridge,100,2400,240000,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0122,PO9046,V008,2026-03-04,laptop,100,39160,3916000,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0123,PO9090,V019,2026-02-20,cleaning service pack,100,11620,1162000,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0124,PO9073,V010,2026-05-29,whiteboard,30,1840,55200,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0125,PO9025,V009,2026-02-14,cleaning service pack,10,9910,99100,Under Review,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0126,PO9064,V001,2026-06-29,a4 paper ream,40,250,10000,Paid,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0127,PO9063,V008,2026-05-06,ups 1kva,15,6770,101550,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0128,PO9030,V014,2026-01-10,printer cartridge,20,2840,56800,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0129,PO9068,V015,2026-06-02,monitor 24 inch,12,8580,102960,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0130,PO9079,V005,2026-07-19,lab microscope,50,26570,1328500,Received,,,,,,,,left_only,False,False,False,False,Missing PO,,False,False,Missing PO
+INV0131,PO1500,V005,2026-04-21,ups 1kva,15,6740,101100,Paid,V005,2026-05-14,ups 1kva,15.0,6740.0,101100.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0132,PO1448,V013,2026-06-15,network switch,80,13370,1069600,Received,V013,2026-07-07,network switch,80.0,13370.0,1069600.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0133,PO1070,V004,2026-03-20,a4 paper ream,40,220,8800,Received,V004,2026-04-28,a4 paper ream,40.0,220.0,8800.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0134,PO1099,V013,2026-04-15,whiteboard,100,2110,211000,Paid,V013,2026-04-24,whiteboard,100.0,2110.0,211000.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0135,PO1179,V005,2026-08-25,network switch,12,9300,111600,Under Review,V005,2026-09-19,network switch,12.0,9300.0,111600.0,Cancelled,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0136,PO1316,V017,2026-04-17,a4 paper ream,40,290,11600,Received,V017,2026-05-14,a4 paper ream,40.0,290.0,11600.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0137,PO1450,V016,2026-06-22,lab microscope,15,34490,517350,Received,V016,2026-07-13,lab microscope,15.0,34490.0,517350.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0138,PO1466,V003,2026-02-09,ups 1kva,5,8160,40800,Received,V003,2026-02-21,ups 1kva,5.0,8160.0,40800.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0139,PO1162,V013,2026-07-23,cleaning service pack,5,10510,52550,Paid,V013,2026-08-25,cleaning service pack,5.0,10510.0,52550.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0140,PO1057,V017,2026-05-01,laptop,50,48940,2447000,Received,V017,2026-06-07,laptop,50.0,48940.0,2447000.0,Closed,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0141,PO1438,V010,2026-08-11,a4 paper ream,50,240,12000,Paid,V010,2026-09-04,a4 paper ream,50.0,240.0,12000.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0142,PO1180,V011,2026-02-12,cleaning service pack,40,6820,272800,Under Review,V011,2026-02-25,cleaning service pack,40.0,6820.0,272800.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0143,PO1261,V004,2026-07-09,office chair,60,5980,358800,Received,V004,2026-07-29,office chair,60.0,5980.0,358800.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0144,PO1271,V002,2026-02-18,printer cartridge,10,2390,23900,Received,V002,2026-02-20,printer cartridge,10.0,2390.0,23900.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0145,PO1045,V007,2026-09-12,laptop,100,47490,4749000,Paid,V007,2026-10-09,laptop,100.0,47490.0,4749000.0,Approved,both,True,True,True,True,Matched,0.0,False,True,Invalid Date
+INV0162,PO1292,V014,2026-03-31,monitor 24 inch,15,10840,162600,Received,V014,2026-03-16,monitor 24 inch,15.0,10840.0,162600.0,Closed,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0179,PO1187,V010,2026-06-26,software license,5,9950,49750,Received,V010,2026-06-20,software license,5.0,9950.0,49750.0,Closed,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0188,PO1113,V008,2026-04-09,office chair,5,7640,38200,Received,V008,2026-03-24,office chair,5.0,7640.0,38200.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0213,PO1027,V018,2026-09-15,lab microscope,12,28120,337440,Under Review,V018,2026-09-05,lab microscope,12.0,28120.0,337440.0,Closed,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0270,PO1370,V017,2026-10-14,network switch,60,10220,613200,Paid,V017,2026-09-25,network switch,60.0,10220.0,613200.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0289,PO1268,V020,2026-04-19,printer cartridge,25,3080,77000,Paid,V020,2026-03-23,printer cartridge,25.0,3080.0,77000.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0316,PO1076,V011,2026-03-30,a4 paper ream,50,300,15000,Paid,V011,2026-03-05,a4 paper ream,50.0,300.0,15000.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0329,PO1074,V018,2026-06-16,printer cartridge,10,1860,18600,Received,V018,2026-05-18,printer cartridge,10.0,1860.0,18600.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0366,PO1003,V004,2026-06-16,printer cartridge,60,2500,150000,Received,V004,2026-05-20,printer cartridge,60.0,2500.0,150000.0,Closed,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0381,PO1221,V005,2026-04-10,lab microscope,20,24090,481800,Received,V005,2026-03-20,lab microscope,20.0,24090.0,481800.0,Cancelled,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0405,PO1247,V011,2026-07-15,monitor 24 inch,20,9020,180400,Received,V011,2026-06-20,monitor 24 inch,20.0,9020.0,180400.0,Closed,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0421,PO1407,V019,2026-07-17,laptop,80,42280,3382400,Under Review,V019,2026-07-08,laptop,80.0,42280.0,3382400.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0424,PO1226,V017,2026-09-24,safety helmet,40,400,16000,Paid,V017,2026-09-19,safety helmet,40.0,400.0,16000.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0445,PO1285,V005,2026-10-06,desktop computer,10,32850,328500,Under Review,V005,2026-09-21,desktop computer,10.0,32850.0,328500.0,Closed,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0451,PO1006,V002,2026-03-11,ups 1kva,20,6430,128600,Paid,V002,2026-02-14,ups 1kva,20.0,6430.0,128600.0,Closed,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0461,PO1048,V003,2026-05-11,safety helmet,80,380,30400,Received,V003,2026-05-05,safety helmet,80.0,380.0,30400.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0462,PO1189,V014,2026-05-03,safety helmet,12,440,5280,Under Review,V014,2026-04-04,safety helmet,12.0,440.0,5280.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0463,PO1357,V004,2026-08-18,laptop,30,42750,1282500,Under Review,V004,2026-08-07,laptop,30.0,42750.0,1282500.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0464,PO1016,V013,2026-10-18,printer cartridge,12,2250,27000,Received,V013,2026-09-22,printer cartridge,12.0,2250.0,27000.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0465,PO1161,V006,2026-10-14,printer cartridge,100,2640,264000,Received,V006,2026-09-15,printer cartridge,100.0,2640.0,264000.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0466,PO1160,V016,2026-07-18,printer cartridge,25,2640,66000,Received,V016,2026-06-18,printer cartridge,25.0,2640.0,66000.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0467,PO1107,V013,2026-02-11,safety helmet,80,640,51200,Received,V013,2026-01-18,safety helmet,80.0,640.0,51200.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0468,PO1451,V002,2026-04-20,safety helmet,100,460,46000,Received,V002,2026-03-20,safety helmet,100.0,460.0,46000.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0469,PO1319,V013,2026-10-12,printer cartridge,40,2180,87200,Paid,V013,2026-09-16,printer cartridge,40.0,2180.0,87200.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0470,PO1026,V019,2026-10-08,desktop computer,100,29400,2940000,Received,V019,2026-09-10,desktop computer,100.0,29400.0,2940000.0,Closed,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0471,PO1200,V002,2026-02-16,standing desk,40,20460,818400,Under Review,V002,2026-01-22,standing desk,40.0,20460.0,818400.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0472,PO1039,V015,2026-06-10,monitor 24 inch,12,9230,110760,Under Review,V015,2026-05-27,monitor 24 inch,12.0,9230.0,110760.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0473,PO1112,V012,2026-02-07,office chair,10,6860,68600,Paid,V012,2026-01-25,office chair,10.0,6860.0,68600.0,Closed,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0474,PO1498,V018,2026-04-30,laptop,40,49910,1996400,Received,V018,2026-04-22,laptop,40.0,49910.0,1996400.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
+INV0475,PO1054,V003,2026-06-10,cat6 cable box,50,3640,182000,Received,V003,2026-05-20,cat6 cable box,50.0,3640.0,182000.0,Approved,both,True,True,True,True,Matched,0.0,True,False,Duplicate Invoice
